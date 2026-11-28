@@ -119,6 +119,7 @@ const Medicines = ({ user }) => {
                         <option value="Suspension">Suspension</option>
                         <option value="Sachet">Sachet</option>
                         <option value="Cream">Cream</option>
+                        <option value="Liquid">Liquid</option>
                       </select>
                     </div>
                     <div className="col-md-6 mb-3">

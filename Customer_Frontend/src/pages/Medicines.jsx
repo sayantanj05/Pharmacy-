@@ -120,6 +120,7 @@ const Medicines = () => {
               <option>Suspension</option>
               <option>Sachet</option>
               <option>Cream</option>
+              <option>Liquid</option>
             </select>
           </div>
           <div className="col-md-3">

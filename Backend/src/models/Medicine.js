@@ -6,7 +6,7 @@ const medicineSchema = new mongoose.Schema(
     codeNumber: { type: String, required: true, unique: true },
     shopId: { type: mongoose.Schema.Types.ObjectId, ref: 'Shop' },
     category: { type: String },
-    medicineType: { type: String, enum: ['Tablet', 'Capsule', 'Syrup', 'Suspension', 'Sachet', 'Cream'], required: true },
+    medicineType: { type: String, enum: ['Tablet', 'Capsule', 'Syrup', 'Suspension', 'Sachet', 'Cream', 'Liquid'], required: true },
     quantityUnit: { type: String, required: true },
     medicineSystem: { type: String, enum: ['Allopathy', 'Homeopathy', 'Ayurvedic'], required: true },
     manufacturer: { type: String },

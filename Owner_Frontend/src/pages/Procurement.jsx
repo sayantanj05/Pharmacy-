@@ -153,6 +153,7 @@ const Procurement = () => {
                       <option>Suspension</option>
                       <option>Sachet</option>
                       <option>Cream</option>
+                      <option>Liquid</option>
                     </select>
                   </td>
                   <td>

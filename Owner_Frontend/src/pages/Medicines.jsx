@@ -148,7 +148,7 @@ const Medicines = ({ user }) => {
                       <div className="col-md-6">
                         <label className="form-label">Medicine Type</label>
                         <select className="form-select" value={formData.medicineType} onChange={(e) => setFormData({ ...formData, medicineType: e.target.value })}>
-                          <option>Tablet</option><option>Capsule</option><option>Syrup</option><option>Suspension</option><option>Sachet</option><option>Cream</option>
+                          <option>Tablet</option><option>Capsule</option><option>Syrup</option><option>Suspension</option><option>Sachet</option><option>Cream</option><option>Liquid</option>
                         </select>
                       </div>
                       <div className="col-md-6">

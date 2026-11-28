@@ -5,7 +5,7 @@ const procurementItemSchema = new mongoose.Schema(
     name: { type: String, required: true },
     medicineType: {
       type: String,
-      enum: ['Tablet', 'Capsule', 'Syrup', 'Suspension', 'Sachet', 'Cream'],
+      enum: ['Tablet', 'Capsule', 'Syrup', 'Suspension', 'Sachet', 'Cream', 'Liquid'],
       default: 'Tablet',
     },
     medicineSystem: {
