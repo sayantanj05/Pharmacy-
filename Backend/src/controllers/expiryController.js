@@ -68,7 +68,7 @@ exports.getExpiryLogs = async (req, res, next) => {
 
 exports.createReplacement = async (req, res, next) => {
   try {
-    const { vendorId, notes } = req.body;
+    const { notes } = req.body;
 
     const filter = { _id: req.params.id };
     if (req.user && req.user.role === 'shop_owner' && req.shopId) {

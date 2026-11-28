@@ -9,7 +9,7 @@ const ExpiryLogs = ({ user }) => {
   const [loading, setLoading] = useState(true);
   const [showModal, setShowModal] = useState(false);
   const [selectedLog, setSelectedLog] = useState(null);
-  const [replacementData, setReplacementData] = useState({ vendorId: '', notes: '' });
+  const [replacementData, setReplacementData] = useState({ notes: '' });
   const refreshToken = useRefreshOnFocus();
 
   const fetchLogs = async () => {
@@ -77,7 +77,7 @@ const ExpiryLogs = ({ user }) => {
                     <td>{log.replacementRequested ? 'Yes' : 'No'}</td>
                     <td>
                       {!log.replacementRequested && (
-                        <button className="btn btn-sm btn-outline-warning" onClick={() => { setSelectedLog(log); setReplacementData({ vendorId: '', notes: '' }); setShowModal(true); }}>
+                        <button className="btn btn-sm btn-outline-warning" onClick={() => { setSelectedLog(log); setReplacementData({ notes: '' }); setShowModal(true); }}>
                           <FaSyncAlt className="me-1" /> Request Replacement
                         </button>
                       )}
@@ -103,13 +103,6 @@ const ExpiryLogs = ({ user }) => {
                   <div className="modal-body">
                     <p><strong>Medicine:</strong> {selectedLog.medicineName}</p>
                     <p><strong>Expiry Date:</strong> {new Date(selectedLog.expiryDate).toLocaleDateString()}</p>
-                    <div className="mb-3">
-                      <label className="form-label">Vendor</label>
-                      <select className="form-select" value={replacementData.vendorId} onChange={(e) => setReplacementData({ ...replacementData, vendorId: e.target.value })} required>
-                        <option value="">Select Vendor</option>
-                        {/* vendors could be loaded here */}
-                      </select>
-                    </div>
                     <div className="mb-3">
                       <label className="form-label">Notes</label>
                       <textarea className="form-control" rows="2" value={replacementData.notes} onChange={(e) => setReplacementData({ ...replacementData, notes: e.target.value })}></textarea>
